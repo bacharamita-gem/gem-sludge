@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-outfit-display);
+  --color-red-600: #B92E28;
+  --color-red-700: #9E2520;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-playfair-display), serif;
+  cursor: none; /* Hide default cursor to use custom mouse tracker */
+}
+/* Enable smooth scrolling for all anchor links */
+html {
+  scroll-behavior: smooth;
+}
+/* Ensure standard interactive elements still look interactive with custom cursor */
+a, button {
+  cursor: none;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+  display: flex;
+  width: max-content;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.arial-font-family {
+  font-family: arial, sans-serif !important;
+}
+
+
+@keyframes ripple {
+  0% {
+    transform: scale(0.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(3.5);
+    opacity: 0;
+  }
+}
+
+@keyframes zoomInOut {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.animate-zoom-in-out {
+  animation: zoomInOut 25s ease-in-out infinite;
+}
