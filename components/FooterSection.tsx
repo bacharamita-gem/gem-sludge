@@ -139,7 +139,7 @@ export default function FooterSection() {
                   href="#machines"
                   className="hover:text-white transition-colors"
                 >
-                  Rotary Dryers (50+ TPD)
+                  Paddle Dryers (1-50 TPD)
                 </a>
               </li>
               <li>
@@ -147,7 +147,7 @@ export default function FooterSection() {
                   href="#machines"
                   className="hover:text-white transition-colors"
                 >
-                  Paddle Dryers
+                
                 </a>
               </li>
               <li>
@@ -176,10 +176,10 @@ export default function FooterSection() {
               </li>
               <li>
                 <a
-                  href="mailto:sg@gemdryers.com"
+                  href="mailto:info@gemdryers.com"
                   className="text-[#C8941A] hover:text-white transition-colors"
                 >
-                  sg@gemdryers.com
+                  info@gemdryers.com
                 </a>
               </li>
               <li>
